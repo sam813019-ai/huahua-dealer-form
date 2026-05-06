@@ -472,7 +472,6 @@
   <img id="profile-avatar" class="profile-avatar" style="display:none" src="" alt="" />
   <div class="profile-info">
     <div class="profile-name" id="profile-name">讀取中...</div>
-    <div class="profile-id" id="profile-id-display"></div>
   </div>
   <div class="profile-badge">LINE 驗證</div>
 </div>
@@ -639,7 +638,7 @@
       <div class="form-group">
         <label>
           上級代理 / 貨源 LINE ID <span class="req">*</span>
-          <span class="hint">若直接向花花官方進貨，請填寫「官方」</span>
+          <span class="hint">若直接向花花進貨，請填寫花花 LINE ID</span>
         </label>
         <input type="text" name="upstream_line_id" id="upstream_line_id"
                placeholder="例：huahua_official / @yourdealer" required />
@@ -709,7 +708,6 @@
 
   function renderProfile(profile) {
     document.getElementById("profile-name").textContent = profile.displayName;
-    document.getElementById("profile-id-display").textContent = "UID: " + profile.userId;
     document.getElementById("line_uid").value = profile.userId;
     document.getElementById("line_uid_display").value = profile.userId;
 
